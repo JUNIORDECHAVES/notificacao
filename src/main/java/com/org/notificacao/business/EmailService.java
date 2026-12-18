@@ -55,5 +55,3 @@ public class EmailService {
     }
 
 }
-//username: reblack140@gmail.com
-//password: stbr yelv txdz ypci
